@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Películas del Estudio Ghibli</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <header class="cabecera">
+    <h1>Películas del Estudio Ghibli</h1>
+    <p class="intro">
+      Catálogo de películas cargado dinámicamente con JavaScript y fetch.
+    </p>
+
+    <div class="buscador-contenedor">
+      <input
+        type="text"
+        id="buscador"
+        placeholder="Buscar por título o director..."
+      >
+    </div>
+  </header>
+
+  <main class="contenedor-principal">
+    <section id="peliculas" class="contenedor-peliculas">
+      <p class="mensaje">Cargando películas...</p>
+    </section>
+  </main>
+
+  <script src="recestas.js"></script>
+</body>
+</html>
